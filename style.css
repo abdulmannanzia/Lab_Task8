@@ -1,0 +1,114 @@
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: #26333b;
+}
+
+h1,
+h2,
+h3,
+.navbar-brand,
+.footer-brand {
+  font-family: 'Playfair Display', serif;
+}
+
+.eyebrow-label {
+  color: #c69b5b;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.section-padding {
+  padding: 85px 0;
+}
+
+.section-title {
+  color: #142b3b;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+
+.navbar {
+  background: #fff;
+  box-shadow: 0 2px 15px #0000000d;
+}
+
+.navbar-brand {
+  color: #142b3b;
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: #26333b;
+  font-weight: 600;
+}
+
+
+.hero-section {
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  background: linear-gradient(90deg, rgba(9, 25, 37, 0.86), rgba(9, 25, 37, 0.28)),
+    url("Front side.jpg") center / cover;
+}
+
+.hero-title {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  line-height: 1.08;
+}
+
+.hero-subtitle {
+  max-width: 580px;
+  font-size: 1.1rem;
+  color: #f1f1f1;
+}
+
+
+.room-card {
+  border: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px #142b3b12;
+}
+
+.room-card-img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.room-price {
+  color: #142b3b;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.room-price small {
+  color: #78838a;
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.assistance-card {
+  background: #142b3b;
+  color: #fff;
+  border-radius: 18px;
+  padding: 35px;
+}
+
+.site-footer {
+  background: #0d202d;
+  color: #d8e0e5;
+}
+
+.footer-brand {
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.footer-brand span {
+  color: #c69b5b;
+}
