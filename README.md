@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="images/screenshot.png" alt="VIP Guest House Website Preview" width="800">
+</p>
+
+
 # VIP Guest House — Official Website
 
 A clean, responsive, single-file landing page built with **HTML5** and **Bootstrap 5.3** for **VIP Guest House**. Designed for fast loading and easy deployment, all custom styling is written inline within `index.html` with zero external CSS or custom JavaScript dependencies.
