@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/screenshot.png" alt="VIP Guest House Website Preview" width="800">
+  <img src="screenshot.png.PNG" alt="VIP Guest House Website Preview" width="800">
 </p>
 
 
